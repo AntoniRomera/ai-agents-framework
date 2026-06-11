@@ -9,7 +9,7 @@ description = "A modular, multi-model framework for building AI agents with plug
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-authors = [{ name = "Antoni Romera Luis", email = "aromera@astrohms.com" }]
+authors = [{ name = "Antoni Romera Luis", email = "toniromeraluis@gmail.com" }]
 keywords = ["ai", "agents", "llm", "anthropic", "gemini", "ollama", "orchestration"]
 classifiers = [
     "Development Status :: 4 - Beta",
